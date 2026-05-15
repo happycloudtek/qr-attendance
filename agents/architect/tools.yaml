@@ -1,0 +1,10 @@
+tools:
+  - name: file_read
+    description: "파일 내용 읽기 (요구사항 문서, 행사 정보, 참조 파일)"
+    input: { 파일경로 }
+    output: { 파일내용 }
+
+  - name: file_write
+    description: "설계 문서 저장 (Sheets 스키마 설계, GAS 흐름 설계)"
+    input: { 파일경로, 내용 }
+    output: { 저장결과 }

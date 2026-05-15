@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "qr-attendance",
+  "owner": {
+    "name": "hiond"
+  },
+  "plugins": [
+    {
+      "name": "qr-attendance",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# 환경 설정
+.env
+*.env.local
+
+# DMAP 시크릿 (토큰 등 민감 정보)
+.dmap/secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 임시 파일
+*.tmp
+*.bak

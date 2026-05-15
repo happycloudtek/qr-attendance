@@ -1,0 +1,11 @@
+{
+  "name": "qr-attendance",
+  "version": "1.0.0",
+  "description": "QR 코드 기반 출석 체크 자동화 플러그인 — GAS 스크립트 자동 생성으로 교육·워크샵 현장 출석 집계 오류 제거",
+  "author": {
+    "name": "hiond",
+    "email": "hiondal@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["qr", "attendance", "gas", "google-apps-script", "automation", "dmap"]
+}

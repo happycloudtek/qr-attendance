@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────
+# 티어 → LLM 모델 매핑 (런타임별)
+# ─────────────────────────────────────────────
+tier_mapping:
+  claude-code:
+    HEAVY: { model: "claude-opus-4-7" }
+    HIGH:  { model: "claude-opus-4-7" }
+    MEDIUM: { model: "claude-sonnet-4-6" }
+    LOW:   { model: "claude-haiku-4-5-20251001" }
+  cursor:
+    HEAVY: { model: "claude-opus-4-7" }
+    HIGH:  { model: "claude-opus-4-7" }
+    MEDIUM: { model: "claude-sonnet-4-6" }
+    LOW:   { model: "claude-haiku-4-5-20251001" }
+  codex:
+    HEAVY: { model: "gpt-5.4" }
+    HIGH:  { model: "gpt-5.4" }
+    MEDIUM: { model: "gpt-5.2-codex" }
+    LOW:   { model: "gpt-5.4-mini" }
+  antigravity:
+    HEAVY: { model: "claude-opus-4-7" }
+    HIGH:  { model: "claude-opus-4-7" }
+    MEDIUM: { model: "claude-sonnet-4-6" }
+    LOW:   { model: "claude-haiku-4-5-20251001" }
+
+# ─────────────────────────────────────────────
+# 추상 도구명 → 실제 도구 매핑
+# 빌트인 도구(Read, Write, Bash 등)만 사용 — lsp/mcp/custom 매핑 없음
+# ─────────────────────────────────────────────
+tool_mapping: {}
+
+# ─────────────────────────────────────────────
+# 액션 카테고리 → 실제 도구 매핑
+# ─────────────────────────────────────────────
+action_mapping:
+  file_read:    ["Read", "Glob", "Grep"]
+  file_write:   ["Write", "Edit"]
+  file_delete:  ["Bash"]
+  code_execute: ["Bash"]
+  network_access: ["WebFetch", "WebSearch"]
+  user_interact:  ["AskUserQuestion"]
+  agent_delegate: ["Agent"]

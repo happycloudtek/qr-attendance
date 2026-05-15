@@ -1,0 +1,10 @@
+tools:
+  - name: file_read
+    description: "파일 내용 읽기 (architect 설계 문서, 요구사항)"
+    input: { 파일경로 }
+    output: { 파일내용 }
+
+  - name: file_write
+    description: "GAS 스크립트 파일 저장 (.gs 파일 작성)"
+    input: { 파일경로, 내용 }
+    output: { 저장결과 }
